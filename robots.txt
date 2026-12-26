@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://holmchrome-website-zyberlane.vercel.app/sitemap.xml
+Disallow: /credits.html
